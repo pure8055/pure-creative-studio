@@ -1,0 +1,448 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#09090b">
+<title>PURE Creative Studio | Design That Speaks</title>
+<meta name="description" content="PURE Creative Studio creates premium visual identities, social media designs and creative experiences for modern brands.">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg: #09090b;
+  --surface: #111114;
+  --white: #f5f5f5;
+  --muted: #9999a3;
+  --purple: #a78bfa;
+  --line: #29292e;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: 'DM Sans', sans-serif;
+  line-height: 1.6;
+}
+
+a { color: inherit; text-decoration: none; }
+
+.container {
+  width: min(1120px, 90%);
+  margin: auto;
+}
+
+nav {
+  height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+}
+
+.logo {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 5px;
+}
+
+.logo span { color: var(--purple); }
+
+.nav-links {
+  display: flex;
+  gap: 34px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.nav-links a:hover { color: white; }
+
+.nav-btn {
+  border: 1px solid #55515f;
+  padding: 10px 18px;
+  font-size: 12px;
+  border-radius: 3px;
+}
+
+.hero {
+  min-height: 690px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 100px 0;
+}
+
+.eyebrow {
+  color: var(--purple);
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+}
+
+.hero h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(55px, 9vw, 112px);
+  line-height: .99;
+  letter-spacing: -6px;
+  max-width: 950px;
+}
+
+.hero h1 span {
+  color: var(--purple);
+}
+
+.hero-bottom {
+  margin-top: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.hero-bottom p {
+  color: var(--muted);
+  max-width: 410px;
+  font-size: 15px;
+}
+
+.primary-btn {
+  display: inline-block;
+  background: var(--white);
+  color: #09090b;
+  padding: 15px 25px;
+  font-size: 13px;
+  font-weight: 700;
+  transition: .3s;
+}
+
+.primary-btn:hover {
+  background: var(--purple);
+  transform: translateY(-3px);
+}
+
+section { padding: 105px 0; }
+
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 45px;
+  gap: 20px;
+}
+
+.section-head h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(35px, 5vw, 55px);
+  letter-spacing: -2px;
+}
+
+.section-head p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.services {
+  border-top: 1px solid var(--line);
+}
+
+.service {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 27px 5px;
+  border-bottom: 1px solid var(--line);
+  transition: .3s;
+}
+
+.service:hover { padding-left: 18px; }
+
+.service h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 23px;
+  font-weight: 500;
+}
+
+.service span {
+  color: var(--purple);
+  font-size: 20px;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.project {
+  min-height: 290px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  position: relative;
+}
+
+.project-art {
+  min-height: 170px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.art-one {
+  background: #171421;
+}
+
+.art-one h3 {
+  font-family: 'Space Grotesk';
+  font-size: 37px;
+  line-height: 1.1;
+}
+
+.art-one h3 span { color: var(--purple); }
+
+.art-two { background: #e9e7e2; color: #151515; }
+
+.art-two h3 {
+  font-family: 'Space Grotesk';
+  font-size: 36px;
+  letter-spacing: -2px;
+}
+
+.art-three { background: #242424; }
+
+.art-three h3 {
+  font-family: 'Space Grotesk';
+  font-size: 45px;
+  letter-spacing: 5px;
+}
+
+.art-four { background: #282036; }
+
+.art-four h3 {
+  font-family: 'Space Grotesk';
+  font-size: 38px;
+}
+
+.project-info {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 22px;
+}
+
+.project-info h4 { font-size: 15px; }
+
+.project-info p {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.about {
+  background: var(--surface);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.about-content {
+  max-width: 800px;
+}
+
+.about-content h2 {
+  font-family: 'Space Grotesk';
+  font-size: clamp(37px, 6vw, 67px);
+  line-height: 1.12;
+  letter-spacing: -3px;
+}
+
+.about-content h2 span { color: var(--purple); }
+
+.about-content p {
+  color: var(--muted);
+  margin-top: 30px;
+  max-width: 550px;
+  font-size: 15px;
+}
+
+.contact {
+  text-align: center;
+  padding: 130px 0;
+}
+
+.contact h2 {
+  font-family: 'Space Grotesk';
+  font-size: clamp(45px, 8vw, 85px);
+  line-height: 1;
+  letter-spacing: -4px;
+  margin-bottom: 25px;
+}
+
+.contact h2 span { color: var(--purple); }
+
+.contact p {
+  color: var(--muted);
+  margin-bottom: 35px;
+}
+
+footer {
+  border-top: 1px solid var(--line);
+  padding: 30px 0;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+footer p {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+footer .logo { font-size: 22px; }
+
+@media(max-width:700px) {
+  .nav-links { display: none; }
+  .hero { min-height: 600px; }
+  .hero h1 { letter-spacing: -3px; }
+  .portfolio-grid { grid-template-columns: 1fr; }
+  .section-head { align-items: start; flex-direction: column; }
+  .contact h2 { letter-spacing: -2px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<nav>
+  <a href="#" class="logo">PURE<span>.</span></a>
+  <div class="nav-links">
+    <a href="#services">Services</a>
+    <a href="#work">Our Work</a>
+    <a href="#about">About</a>
+  </div>
+  <a href="#contact" class="nav-btn">Let's Talk ↗</a>
+</nav>
+
+<header class="hero">
+  <div class="eyebrow">Independent Creative Studio · India</div>
+  <h1>Ideas into<br><span>Identity.</span></h1>
+  <div class="hero-bottom">
+    <p>We build meaningful visual experiences that help brands stand out, connect and grow.</p>
+    <a href="#work" class="primary-btn">Explore Our Work ↗</a>
+  </div>
+</header>
+
+<section id="services">
+  <div class="section-head">
+    <h2>What We Do.</h2>
+    <p>Creative solutions for modern brands.</p>
+  </div>
+
+  <div class="services">
+    <div class="service">
+      <h3>01. Social Media Design</h3><span>↗</span>
+    </div>
+    <div class="service">
+      <h3>02. Brand Identity</h3><span>↗</span>
+    </div>
+    <div class="service">
+      <h3>03. Marketing Creatives</h3><span>↗</span>
+    </div>
+    <div class="service">
+      <h3>04. Posters & Advertisements</h3><span>↗</span>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="section-head">
+    <h2>Selected Work.</h2>
+    <p>Our creative direction.</p>
+  </div>
+
+  <div class="portfolio-grid">
+    <article class="project">
+      <div class="project-art art-one">
+        <h3>YOUR NEXT<br><span>BIG MOVE.</span></h3>
+      </div>
+      <div class="project-info">
+        <h4>Education Campaign</h4>
+        <p>01 / CONCEPT</p>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-art art-two">
+        <h3>THINK<br>BEYOND.</h3>
+      </div>
+      <div class="project-info">
+        <h4>Brand Campaign</h4>
+        <p>02 / CONCEPT</p>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-art art-three">
+        <h3>PURE.</h3>
+      </div>
+      <div class="project-info">
+        <h4>Visual Identity</h4>
+        <p>03 / CONCEPT</p>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-art art-four">
+        <h3>CREATE<br>WITHOUT<br>LIMITS.</h3>
+      </div>
+      <div class="project-info">
+        <h4>Creative Direction</h4>
+        <p>04 / CONCEPT</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="about-content">
+    <div class="eyebrow">A Little About Us</div>
+    <h2>Good design is not decoration. <span>It's communication.</span></h2>
+    <p>PURE Creative Studio is an independent creative studio focused on thoughtful design, strong visual identity and meaningful brand communication. We believe every brand deserves to be seen differently.</p>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="eyebrow">Have a project in mind?</div>
+  <h2>Let's create<br><span>something great.</span></h2>
+  <p>Have an idea? We'd love to hear about it.</p>
+  <a href="mailto:" class="primary-btn">Get In Touch ↗</a>
+</section>
+
+<footer>
+  <div class="footer-content">
+    <a href="#" class="logo">PURE<span>.</span></a>
+    <p>Independent Creative Studio · India</p>
+    <p>© 2026 PURE Creative Studio</p>
+  </div>
+</footer>
+</div>
+
+</body>
+</html>
